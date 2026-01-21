@@ -1,2 +1,10 @@
 # Computer-Vision-From-Scratch
-his repository demonstrates a complete workflow covering both low-level image operations and high-level feature-based vision techniques, implemented using Python, NumPy, OpenCV, and Matplotlib. The project emphasizes clarity, modularity, and visual verification of results
+This repository contains the implementation of a comprehensive Computer Vision assignment focused on understanding and applying classical image processing and feature detection techniques. The primary objective of this project is to develop a strong conceptual and practical foundation by implementing key algorithms from scratch, rather than relying solely on built-in library functions.
+
+The project begins with the manual implementation of a 2D convolution engine for grayscale images, which serves as the core operation behind many image processing tasks. Using this custom convolution function, fundamental filters such as Mean filtering for image smoothing, Sobel operators for edge detection, and image sharpening filters are constructed and applied to real images to analyze their effects.
+
+Building upon these basics, the repository explores template matching techniques using OpenCV, along with Non-Maximum Suppression (NMS) to remove redundant and overlapping detections. To handle variations in object size, multi-scale template matching is also implemented, enabling more robust object detection across different scales.
+
+The final part of the project addresses a more advanced real-world problem: puzzle reconstruction using the Scale-Invariant Feature Transform (SIFT). Keypoints and descriptors are extracted from randomly ordered image fragments, matched automatically using feature matching techniques, and filtered to remove outliers. Geometric transformations and homography estimation are then applied to progressively align and stitch the fragments together, resulting in the reconstruction of the original image.
+
+Overall, this repository demonstrates a complete workflow covering both low-level image operations and high-level feature-based vision techniques, implemented using Python, NumPy, OpenCV, and Matplotlib. The project emphasizes clarity, modularity, and visual verification of results, making it a solid academic and practical reference for classical Computer Vision concepts.
